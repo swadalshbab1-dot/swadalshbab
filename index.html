@@ -1,0 +1,39 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>سواعد الشباب | قريباً 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Reem+Kufi:wght@600&display=swap">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#030a18;color:#eef8ff;font-family:"Reem Kufi",Tahoma,sans-serif}
+header{position:relative;height:100%;background:radial-gradient(circle at 50% 45%,#10365e,#06142a 55%,#030a18)}
+#orn{position:absolute;inset:0;overflow:hidden;touch-action:none}#orn canvas{position:absolute;pointer-events:none}
+.t{position:absolute;left:0;right:0;text-align:center;pointer-events:none;z-index:2}
+h1{top:calc(env(safe-area-inset-top,0px) + 4%);margin:0;font-size:min(10vw,7vh);line-height:1.8;white-space:nowrap;background:linear-gradient(160deg,#c99a2e 20%,#ffe08a 40%,#fffdf0 50%,#f0c14b 60%,#a8761a 82%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.soon{bottom:calc(env(safe-area-inset-bottom,0px) + 4%)}.soon b{display:block;font-size:min(11vw,6.5vh);color:#ffd977}.soon span{display:block;font-size:min(5.5vw,3.4vh);letter-spacing:.2em;color:#8fe3f5;margin-top:6px}</style></head>
+<body><header><h1 class="t">بيوت الله منازلنا</h1><div class="t soon"><b>قريباً 2027</b><span dir="ltr">COMING SOON 2027</span></div></header>
+<script>(()=>{const $=s=>document.querySelector(s),theme='rings',dg={open:false};
+const orn=document.createElement('div'),under=document.createElement('canvas'),over=document.createElement('canvas');orn.id='orn';orn.setAttribute('aria-hidden','true');$('header').append(orn);const ug=under.getContext('2d'),tg=over.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* [نصف القطر الداخلي، الخارجي، النوع، لون الحرف، السرعة] */
+const RINGS=[[1.55,1.95,'big','#1c78c8',.012],[1.46,1.52,'micro','#a9dcf2',-.01],[.865,1,'aya','#4fc3ff',-.012],[.73,.86,'aya','#eef8ff',.016],[.595,.725,'aya','#4fc3ff',-.02],[.46,.59,'aya','#eef8ff',.025],[.33,.455,'aya','#4fc3ff',-.03]];
+const AYAT=['إِنَّمَا يَعْمُرُ مَسَاجِدَ اللَّهِ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَأَقَامَ الصَّلَاةَ وَآتَى الزَّكَاةَ وَلَمْ يَخْشَ إِلَّا اللَّهَۖ فَعَسَىٰ أُولَٰئِكَ أَن يَكُونُوا مِنَ الْمُهْتَدِينَ','فِي بُيُوتٍ أَذِنَ اللَّهُ أَن تُرْفَعَ وَيُذْكَرَ فِيهَا اسْمُهُ يُسَبِّحُ لَهُ فِيهَا بِالْغُدُوِّ وَالْآصَالِ','وَطَهِّرْ بَيْتِيَ لِلطَّائِفِينَ وَالْقَائِمِينَ وَالرُّكَّعِ السُّجُودِ','فِيهِ رِجَالٌ يُحِبُّونَ أَن يَتَطَهَّرُواۚ وَاللَّهُ يُحِبُّ الْمُطَّهِّرِينَ','إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ'];
+const CAL='"Aref Ruqaa","Amiri",serif';let sprites=[],key='',M=0,spin=0,spinv=0,lx=null,last=0,clock=0,sp=0;
+const layout=(W,H)=>({wide:0,m:Math.min(W*.47,H*.29)/1.95,x:.5,y:.45});
+function build(W,H,k){const P=layout(W,H);M=P.m;let seed=11;const r01=()=>(seed=(seed*16807)%2147483647)/2147483647,AB='ابجدهوزحطيكلمنسعفصقرشتثخذضظغ';
+sprites=RINGS.map(([a,b,type,col,v],n)=>{if(P.wide&&n<2){a+=n?.84:.87;b+=n?.86:.91}const q0=n<2?Math.min(k,1.5):k;const S=Math.ceil(b*M*2+12),c=document.createElement('canvas');c.width=c.height=S*q0;const g=c.getContext('2d');g.scale(q0,q0);g.translate(S/2,S/2);const r=(a+b)/2*M,h=(b-a)*M;
+const line=(rr,cl,w)=>{g.strokeStyle=cl;g.lineWidth=w;g.beginPath();g.arc(0,0,rr,0,7);g.stroke()};
+line(r,'#06193599',h);g.textAlign='center';g.textBaseline='middle';
+const run=(size,color,gap,alpha,jit)=>{g.fillStyle=color;g.globalAlpha=alpha;g.font=`700 ${size}px ${CAL}`;const n=Math.floor(6.283*r/(size*gap));for(let i=0;i<n;i++){g.save();g.rotate(i/n*6.283);g.translate((r01()-.5)*size*.2,-r+(r01()-.5)*h*jit);g.rotate((r01()-.5)*.6);g.fillText(AB[Math.floor(r01()*28)],0,0);g.restore()}g.globalAlpha=1};
+g.save();g.beginPath();g.arc(0,0,b*M,0,7);g.arc(0,0,a*M,0,7,true);g.clip();
+if(type=='big'){run(h*.95,'#0f4f8f',.62,.55,.1);run(h*.68,col,.4,1,.3);run(h*.34,'#9fd8f5',.95,.75,.8)}else if(type=='aya'){const one=(AYAT[n-2]+' ۝').split(' '),C=6.283*r;let size=h*.9;g.fillStyle=col;g.direction='rtl';const set=()=>g.font=`700 ${size}px ${CAL}`,sum=a=>a.reduce((t,w)=>t+g.measureText(w).width+size*.22,0);set();const box=g.measureText(one.join(' ')),tall=(box.actualBoundingBoxAscent+box.actualBoundingBoxDescent)/size,max=h*1.02/tall;size=max;set();const reps=Math.max(1,Math.round(C/sum(one))),words=Array(reps).fill(one).flat();size=Math.min(max,size*C/sum(words));set();const m=g.measureText(one.join(' ')),dy=(m.actualBoundingBoxAscent-m.actualBoundingBoxDescent)/2;const gap=(C-words.reduce((t,w)=>t+g.measureText(w).width,0))/words.length;let t=0;for(const w of words){const len=g.measureText(w).width;g.save();g.rotate(-(t+len/2)/r);g.fillText(w,0,-r+dy);g.restore();t+=len+gap}}else{g.fillStyle=col;const q=Math.floor(6.283*r/2.6);for(let i=0;i<q;i++){g.save();g.rotate(i/q*6.283);for(let y=0;y<3;y++)if(r01()<.62)g.fillRect(-.8,-r-h/2+y*h/3+.5,1.6,h/3-1);g.restore()}}
+g.restore();line(b*M,'#7fd6ee',1);line(a*M,'#d8eefa66',.8);return[c,S,v]})}
+function ornament(n){const W=orn.clientWidth,H=orn.clientHeight,k=Math.min(devicePixelRatio||1,2);const dt=Math.min(.05,(n-last)/1000)||0;last=n;if(dg.open){requestAnimationFrame(ornament);return}
+if(theme=='rings'&&W&&H>50&&scrollY<innerHeight*1.7){const id=W+'x'+Math.round(H/160)+(document.fonts?.check('700 30px "Aref Ruqaa"','ابج')?'f':'');if(id!=key){key=id;build(W,H,k);const P=layout(W,H),cx=W*P.x,cy=H*P.y;for(const[c,g]of[[under,ug],[over,tg]]){c.width=W*k;c.height=H*k;c.style.cssText='left:0;top:0;width:'+W+'px;height:'+H+'px';g.setTransform(k,0,0,k,0,0)}
+ug.lineWidth=1;[[1.13,'#8fd8f033'],[1.95,'#8fd8f01c']].forEach(([m,c])=>{ug.strokeStyle=c;ug.beginPath();ug.arc(cx,cy,M*m,0,7);ug.stroke()});
+ug.translate(cx,cy);const gl=ug.createRadialGradient(-M*.5,-M*.6,0,0,0,M*1.5);gl.addColorStop(0,'rgba(60,160,230,.28)');gl.addColorStop(1,'rgba(10,60,120,0)');ug.fillStyle=gl;ug.beginPath();ug.arc(0,0,M*1.5,0,7);ug.fill();
+tg.translate(cx,cy);tg.strokeStyle='#eef8ff';tg.lineWidth=2.5;tg.beginPath();tg.arc(0,0,M*1.03,0,7);tg.stroke();tg.strokeStyle='#2bd0dc';tg.lineWidth=1.5;tg.beginPath();tg.arc(0,0,M*1.055,2,4.6);tg.stroke();tg.strokeStyle='#d8eefa';tg.beginPath();tg.arc(0,0,M*.32,0,7);tg.stroke()
+const E=P.wide?2.86:1.95;[[E+.06,'#2bd0dc',2],[E+.02,'#eef8ff',2.5],[E-.42-(P.wide?.02:0),'#d8eefa88',1]].forEach(([m,c,w])=>{tg.strokeStyle=c;tg.lineWidth=w;tg.beginPath();tg.arc(0,0,M*m,0,7);tg.stroke()})
+sprites.forEach(([c,S])=>c.style.cssText=`left:${cx-S/2}px;top:${cy-S/2}px;width:${S}px;height:${S}px;will-change:transform`);orn.replaceChildren(under,...sprites.map(x=>x[0]),over)}
+if(!calm)clock+=dt;spin+=spinv*dt*60;spinv*=Math.pow(.95,dt*60);
+if(!calm){sp+=(Math.min(scrollY/innerHeight,1.8)-sp)*(1-Math.exp(-dt*10));orn.style.transform=`translate3d(0,${sp*6}%,0) scale(${1+sp*.1})`}const open=calm?1:1-Math.pow(1-Math.min(1,clock/1.8),3);
+sprites.forEach(([c,S,v])=>{c.style.opacity=open;c.style.transform=`rotate(${clock*v+spin*Math.sign(v)}rad)`})}
+if(!calm)requestAnimationFrame(ornament)}
+document.fonts?.load('700 30px "Aref Ruqaa"','ابج');
+orn.onpointerdown=e=>lx=e.clientX;orn.onpointermove=e=>{if(lx!=null){spinv=(e.clientX-lx)*.004;lx=e.clientX}};orn.onpointerup=orn.onpointercancel=orn.onpointerleave=()=>lx=null;
+if(calm){document.fonts?.ready.then(()=>ornament(0));addEventListener('resize',()=>ornament(0));ornament(0)}else requestAnimationFrame(ornament);
+})()</script></body></html>
